@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgCare" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5fb"/>
+      <stop offset="100%" stop-color="#ebe5f5"/>
+    </linearGradient>
+    <linearGradient id="bottleBody" x1="120" y1="140" x2="220" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bfb2e2"/>
+      <stop offset="100%" stop-color="#6d4fc2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgCare)"/>
+  <ellipse cx="200" cy="346" rx="115" ry="12" fill="#d8cfe8" opacity="0.55"/>
+  <!-- Spray Bottle -->
+  <rect x="114" y="138" width="96" height="196" rx="22" fill="url(#bottleBody)"/>
+  <rect x="130" y="176" width="64" height="96" rx="12" fill="#ffffff"/>
+  <rect x="142" y="196" width="40" height="8" rx="4" fill="#221b35"/>
+  <rect x="142" y="214" width="28" height="6" rx="3" fill="#6d4fc2"/>
+  <rect x="142" y="230" width="34" height="6" rx="3" fill="#bfb2e2"/>
+  <!-- Mist Pump Head -->
+  <rect x="146" y="108" width="32" height="30" rx="6" fill="#221b35"/>
+  <rect x="140" y="84" width="44" height="24" rx="8" fill="#fdf7cc" stroke="#221b35" stroke-width="3"/>
+  <rect x="184" y="90" width="12" height="10" rx="3" fill="#221b35"/>
+  <!-- Lace Wig Cap -->
+  <ellipse cx="272" cy="274" rx="56" ry="52" fill="#e5d0b5" stroke="#c8ab89" stroke-width="3"/>
+  <path d="M222 288C242 296 302 296 322 288" stroke="#c8ab89" stroke-width="8" stroke-linecap="round"/>
+  <path d="M236 244L308 290M254 232L318 272M290 232L226 272M308 244L236 290" stroke="#d5bc9c" stroke-width="1.5" opacity="0.7"/>
+</svg>

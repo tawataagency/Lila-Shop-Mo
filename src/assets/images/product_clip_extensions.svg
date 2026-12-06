@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgWeft" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f6fc"/>
+      <stop offset="100%" stop-color="#ede8f6"/>
+    </linearGradient>
+    <linearGradient id="hairWeft1" x1="100" y1="80" x2="300" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5e34"/>
+      <stop offset="55%" stop-color="#b6834c"/>
+      <stop offset="100%" stop-color="#cfa368"/>
+    </linearGradient>
+    <linearGradient id="hairWeft2" x1="100" y1="110" x2="290" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6b4423"/>
+      <stop offset="100%" stop-color="#9e6d3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgWeft)"/>
+  <ellipse cx="200" cy="350" rx="115" ry="12" fill="#d8cfe8" opacity="0.5"/>
+  <!-- Back Layered Wefts -->
+  <path d="M108 112H292L308 322C265 334 235 336 200 332C165 336 135 334 92 322L108 112Z" fill="url(#hairWeft2)"/>
+  <!-- Front Main Weft -->
+  <path d="M122 88H278L292 316C258 326 230 328 200 324C170 328 142 326 108 316L122 88Z" fill="url(#hairWeft1)"/>
+  <!-- Stitched Lace Band & Clips -->
+  <rect x="118" y="82" width="164" height="16" rx="5" fill="#4a2e1b"/>
+  <g fill="#221b35">
+    <rect x="132" y="76" width="22" height="10" rx="3"/>
+    <rect x="189" y="76" width="22" height="10" rx="3"/>
+    <rect x="246" y="76" width="22" height="10" rx="3"/>
+  </g>
+  <!-- Silky Strand Lines -->
+  <path d="M142 104C138 180 132 250 128 312M165 104C162 180 158 250 154 316M190 104C189 180 188 250 186 318M212 104C214 180 215 250 217 318M236 104C240 180 244 250 248 316M258 104C264 180 268 250 272 312" stroke="#ebd1a7" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <!-- Small Side Piece Badge -->
+  <rect x="256" y="256" width="76" height="62" rx="14" fill="#ffffff" stroke="#e2daf0" stroke-width="2"/>
+  <path d="M274 276H314M274 290H306M274 304H298" stroke="#6d4fc2" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

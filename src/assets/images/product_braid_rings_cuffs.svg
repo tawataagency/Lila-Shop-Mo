@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgCuffs" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5fb"/>
+      <stop offset="100%" stop-color="#ebe5f5"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5dc8c"/>
+      <stop offset="50%" stop-color="#cfa044"/>
+      <stop offset="100%" stop-color="#9e7424"/>
+    </linearGradient>
+    <linearGradient id="silverRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f4f8"/>
+      <stop offset="50%" stop-color="#b8b5c4"/>
+      <stop offset="100%" stop-color="#7c788a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgCuffs)"/>
+  <!-- Organizer Box -->
+  <rect x="64" y="84" width="272" height="232" rx="24" fill="#ffffff" stroke="#dfd8ee" stroke-width="3"/>
+  <line x1="200" y1="84" x2="200" y2="316" stroke="#ece7f6" stroke-width="3"/>
+  <line x1="64" y1="200" x2="336" y2="200" stroke="#ece7f6" stroke-width="3"/>
+  <!-- Top-Right Gold Braid Cuffs -->
+  <rect x="96" y="114" width="32" height="48" rx="8" stroke="url(#goldRing)" stroke-width="8"/>
+  <rect x="142" y="122" width="28" height="36" rx="7" stroke="url(#goldRing)" stroke-width="7"/>
+  <!-- Top-Left Silver Rings -->
+  <circle cx="242" cy="140" r="22" stroke="url(#silverRing)" stroke-width="7"/>
+  <circle cx="294" cy="140" r="18" stroke="url(#silverRing)" stroke-width="6"/>
+  <!-- Bottom-Right Filigree Cuffs -->
+  <rect x="96" y="232" width="76" height="18" rx="6" fill="url(#goldRing)"/>
+  <rect x="96" y="262" width="76" height="18" rx="6" fill="url(#silverRing)"/>
+  <circle cx="116" cy="241" r="3" fill="#ffffff"/>
+  <circle cx="134" cy="241" r="3" fill="#ffffff"/>
+  <circle cx="152" cy="241" r="3" fill="#ffffff"/>
+  <!-- Bottom-Left Charms & Stars -->
+  <path d="M268 228L274 244L290 246L278 258L281 274L268 266L255 274L258 258L246 246L262 244L268 228Z" fill="url(#goldRing)"/>
+  <circle cx="305" cy="264" r="10" fill="url(#goldRing)"/>
+</svg>

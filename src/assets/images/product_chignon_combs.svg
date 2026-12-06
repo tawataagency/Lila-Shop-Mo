@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgCombs" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5fb"/>
+      <stop offset="100%" stop-color="#eae4f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgCombs)"/>
+  <!-- Carbon Pintail Comb -->
+  <g transform="rotate(-18 200 200)">
+    <rect x="70" y="138" width="150" height="12" rx="6" fill="#221b35"/>
+    <path d="M220 144H336" stroke="#9b95ad" stroke-width="5" stroke-linecap="round"/>
+    <path d="M78 150V182M87 150V182M96 150V182M105 150V182M114 150V182M123 150V182M132 150V182M141 150V182M150 150V182M159 150V182M168 150V182M177 150V182M186 150V182M195 150V182M204 150V182M213 150V182" stroke="#221b35" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <!-- Teasing Fork Comb -->
+  <g transform="rotate(14 200 240)">
+    <rect x="90" y="220" width="142" height="14" rx="7" fill="#6d4fc2"/>
+    <path d="M100 234V262M112 234V256M124 234V262M136 234V256M148 234V262M160 234V256M172 234V262M184 234V256M196 234V262" stroke="#6d4fc2" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M232 224H306M232 230H306M236 236H300" stroke="#9b95ad" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Salon Sectioning Duckbill Clips -->
+  <rect x="86" y="290" width="96" height="18" rx="9" fill="#221b35"/>
+  <rect x="210" y="290" width="96" height="18" rx="9" fill="#bfb2e2"/>
+  <circle cx="102" cy="299" r="3" fill="#fdf7cc"/>
+  <circle cx="226" cy="299" r="3" fill="#221b35"/>
+</svg>
